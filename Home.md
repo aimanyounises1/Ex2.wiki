@@ -5,7 +5,7 @@ this project allows us to creat a directed graph containing nodes and edges and 
 # Object's classes:
 **NodeData:** This is one of the basic objects in my project, creating graph nodes and handling it.
 
-**EdgeData**: This is one of the basic objects in my project, creating graph edges and handling it.
+[EdgeData:](https://github.com/aimanyounises1/Ex2/wiki/NodeData) This is one of the basic objects in my project, creating graph edges and handling it.
 
 [DGraph](https://github.com/aimanyounises1/Ex2/wiki/DGraph) This is the main data structure in my project, containing the nodes and the edges. Able to make changes in the nodes and make new edges.
 
