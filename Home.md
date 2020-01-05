@@ -12,7 +12,7 @@ this project allows us to creat a directed graph containing nodes and edges and 
 
 
 # Algorithmis class:
-**Graph_Algo:** this class has multiple algorithims for a directed graph such as shortest path
+[Graph_Algo:](https://github.com/aimanyounises1/Ex2/wiki/Graph_Algo) this class has multiple algorithims for a directed graph such as shortest path
 
 # Graph_GUI class:
 [Graph_GUI:](https://github.com/aimanyounises1/Ex2/wiki/Graph_GUI) this class allows us to draw the graph we're working on, add nodes,connect edges and use algorithms that are contained in Graph_Algo
