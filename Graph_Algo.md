@@ -20,7 +20,7 @@
 
 **List<node_data> shortestPath(int src, int dest)):** returns the list of nodes that the shortest path goes through to get from node src to node dest
 
-** List<node_data> TSP(List<Integer> targets):**  builds a graph that's contained in the original graph with only the nodes in targets and only the edges that connected betweeen those nodes then it calculates the shortest path while going through all the nodes.
+** List<node_data> TSP(List<Integer> targets):**  builds a graph that's contained in the original graph with only the nodes in targets and only the edges that connected betweeen those nodes then it calculates the shortest path while going through all the nodes. and if the nodes are not connected strongly then we the method returns an error
 
 **graph copy(): ** copies the graph in this class to another graph.
 
